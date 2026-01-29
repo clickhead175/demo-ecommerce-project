@@ -1,0 +1,25 @@
+{
+  "name": "fake-store-server",
+  "homepage": "https://github.com/clickhead175/Demo-Ecommerce-MERN-Project",
+  "version": "1.0.0",
+  "description": "Fake store API for portfolio project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+  "cors": "^2.8.5",
+  "express": "^4.18.2",
+  "helmet": "^7.0.0",
+  "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
+
